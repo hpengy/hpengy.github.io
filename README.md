@@ -9,7 +9,7 @@
 Beijing, China
 
 - [AutoLoCo](https://arxiv.org/abs/2609.36662) — Adaptive Synchronization for Distributed LLM Training
-- [Fast Long LLM](https://github.com/hpengy/long-context) — Linear-Complexity Long-Context Processing
+- Fast Long LLM — Linear-Complexity Long-Context Processing
 - Segmental Consistency Distillation
 
 </div>
@@ -20,8 +20,8 @@ Beijing, China
 
 Qinhuangdao, China
 
-- RISC-V Operating Systems — [FAT32 Storage on the CV1811](https://github.com/hpengy/myos-kernel) and [Multicore Kernel Development](https://github.com/hpengy/code_neuquare-os)
-- [Wireless Control of an Omnidirectional Mobile Robot](https://github.com/hpengy/robomaster_code)
+- RISC-V Operating Systems — FAT32 Storage on the CV1811 and Multicore Kernel Development
+- Wireless Control of an Omnidirectional Mobile Robot
 
 </div>
 
